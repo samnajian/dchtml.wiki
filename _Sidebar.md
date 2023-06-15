@@ -1,3 +1,2 @@
 This is the custom sidebar
-
-- [ ] #asdasd
+Let's get started with it!
