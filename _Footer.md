@@ -1,0 +1,1 @@
+A good footer is always in the footer!
